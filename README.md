@@ -15,9 +15,10 @@
 
 ## Thành phần nộp bài trên Repository
 
-1. **Slide thuyết trình:** [`docs/Slide_Thuyet_Trinh.pdf`](docs/Slide_Thuyet_Trinh.pdf)
-2. **Tài liệu hướng dẫn chi tiết:** [`docs/TAI_LIEU_HUONG_DAN.md`](docs/TAI_LIEU_HUONG_DAN.md)
-3. **Source code demo:** Toàn bộ mã nguồn Flutter trong [`lib/`](lib/), cấu hình [`pubspec.yaml`](pubspec.yaml) và dữ liệu dinh dưỡng [`assets/data/nutrition.json`](assets/data/nutrition.json)
+1. **Source code trên Flutter:** Toàn bộ mã nguồn trong [`lib/`](lib/), cấu hình [`pubspec.yaml`](pubspec.yaml) và dữ liệu dinh dưỡng [`assets/data/nutrition.json`](assets/data/nutrition.json)
+2. **Slide thuyết trình:** [`docs/Slide_Thuyet_Trinh.pdf`](docs/Slide_Thuyet_Trinh.pdf)
+3. **Tài liệu hướng dẫn:** [`docs/Tài Liệu Hướng Dẫn.docx`](docs/T%C3%A0i%20Li%E1%BB%87u%20H%C6%B0%E1%BB%9Bng%20D%E1%BA%ABn.docx) và bản Markdown [`docs/TAI_LIEU_HUONG_DAN.md`](docs/TAI_LIEU_HUONG_DAN.md)
+4. **Video demo trên YouTube:** [Xem Video Demo trên YouTube](https://www.youtube.com/shorts/1AwMxr0RTkY)
 
 ---
 
